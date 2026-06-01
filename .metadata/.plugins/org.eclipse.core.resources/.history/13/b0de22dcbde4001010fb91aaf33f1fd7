@@ -1,0 +1,5 @@
+package com.ashish.property_service.dto;
+
+public class Room {
+
+}
